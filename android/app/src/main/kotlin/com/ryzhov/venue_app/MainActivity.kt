@@ -1,4 +1,4 @@
-package com.ryzhov.venue_app
+package com.ryzhov.venue.app
 
 import io.flutter.embedding.android.FlutterActivity
 
