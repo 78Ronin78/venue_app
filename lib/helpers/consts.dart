@@ -1,4 +1,4 @@
-/// Константы живут тут
+/// Константы
 class Consts {
   static const humanFriendlyDelay = 250;
 }
